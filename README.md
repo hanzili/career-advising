@@ -68,6 +68,8 @@ Quant                   |
 * [example 1](https://github.com/pittcsc/Summer2022-Internships)
 * [example 2](https://github.com/ChrisDryden/Canadian-Tech-Internships-Summer-2022)
 
+**Hanzilla Jobs**: [Canadian student internships and new-grad jobs](https://jobs.hanzilla.co/internships/) is a free daily-updated board for students and recent grads looking for Canada-specific internships, co-ops, new-grad, junior, and entry-level roles across software, data, finance, engineering, business, sciences, and related fields.
+
 **⭐ AppTrack**
 This [application](https://apptrack.tech/) links to a Github repo for internships and new grad applications. It will send you an email everytime the repo is updated with new jobs. Make sure to subscribe with your email!
 
